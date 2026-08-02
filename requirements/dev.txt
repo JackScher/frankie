@@ -1,0 +1,6 @@
+-r base.txt
+
+black==26.5.1
+gunicorn==26.0.0
+ruff==0.15.20
+mypy

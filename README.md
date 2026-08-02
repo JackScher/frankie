@@ -1,0 +1,1 @@
+Frankie is my playground project. It`s a constantly evolving application where I experiment with architecture, backend development, frontend, infrastructure, and new technologies. Like its namesake, it's assembled piece by piece and comes alive with every new feature.
